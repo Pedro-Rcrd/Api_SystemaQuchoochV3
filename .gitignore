@@ -1,0 +1,14 @@
+# App settings sensibles
+appsettings.Development.json
+appsettings.Production.json
+
+# Variables de entorno
+*.env
+
+# Build
+bin/
+obj/
+
+# IDE
+.vs/
+.vscode/
